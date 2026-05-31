@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <!-- *** CAMBIA EL TÍTULO DE LA PESTAÑA *** -->
+  <title>Alicia Boza — Realizadora Multidisciplinaria</title>
+  <meta name="description" content="Soy Alicia Sofía Boza, realizadora multidisciplinaria. Fotografía, audiovisual, diseño e ilustración. Lima, Perú."/>
+  <!-- FUENTES — Bebas Neue para nombre gigante + DM Sans para texto + Cormorant para énfasis -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Space+Mono&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="c-dot"></div>
+<div id="c-ring"></div>
+
+<!-- ══════════════════════════════════════════
+     LOADER
+══════════════════════════════════════════ -->
+<div id="loader">
+  <div class="ld-name">
+    <span class="ld-a">A</span><span class="ld-b">B</span>
+  </div>
+  <div class="ld-bar"><div class="ld-fill"></div></div>
+  <p class="ld-label">Cargando portafolio</p>
+</div>
+
+<!-- ══════════════════════════════════════════
+     NAVEGACIÓN
+══════════════════════════════════════════ -->
+<nav id="nav">
+  <!-- *** CAMBIA EL LOGO *** -->
+  <a href="#inicio" class="nav-logo">AB<span>.</span></a>
+  <button id="nav-btn" aria-label="Menú">
+    <span></span><span></span>
+  </button>
+  <ul id="nav-menu">
+    <li><a href="#trabajos" class="nl">Trabajos</a></li>
+    <li><a href="#sobre"    class="nl">Sobre mí</a></li>
+    <li><a href="#skills"   class="nl">Skills</a></li>
+    <li><a href="#contacto" class="nl">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     HERO — FONDO NEGRO + NOMBRE GIGANTE
+══════════════════════════════════════════ -->
+<section id="inicio" class="hero">
+
+  <!-- NOMBRE ENORME AL TOPE -->
+  <div class="hero-name-wrap">
+    <h1 class="hero-name">
+      <!-- *** CAMBIA EL NOMBRE *** -->
+      <span class="hn-solid">ALICIA</span>
+      <span class="hn-outline">BOZA</span>
+    </h1>
+  </div>
+
+  <!-- STRIP INFO HORIZONTAL -->
+  <div class="hero-strip">
+    <div class="hs-col">
+      <!-- *** CAMBIA EL ROL *** -->
+      <p class="hs-rol">Realizadora Multidisciplinaria</p>
+      <p class="hs-lugar">Lima, Perú</p>
+    </div>
+    <div class="hs-col hs-col--center">
+      <nav class="hs-nav">
+        <a href="#trabajos">Trabajos</a>
+        <a href="#sobre">Info</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div class="hs-col hs-col--right">
+      <!-- *** CAMBIA LA FRASE *** -->
+      <p class="hs-frase">Fotografía · Audiovisual<br/>Diseño · Ilustración</p>
+    </div>
+  </div>
+
+  <!-- GRID EDITORIAL DE IMÁGENES -->
+  <div class="hero-grid">
+    <!-- *** REEMPLAZA: src="images/hero-foto.jpg" *** -->
+    <div class="hg-a">
+      <img src="https://static.wixstatic.com/media/8c7979_ff5d9add470d4947adc118c1abc3a23d~mv2.jpg" alt="Fotografía Alicia Boza"/>
+      <div class="hg-tag"><span>Fotografía</span><span class="hg-yr">2024</span></div>
+    </div>
+    <div class="hg-b">
+      <img src="https://static.wixstatic.com/media/8c7979_506c67d57ffd43a0a60bb39e744b3fc1~mv2.jpg" alt="Producto"/>
+      <div class="hg-tag"><span>Producto</span><span class="hg-yr">2024</span></div>
+    </div>
+    <div class="hg-c">
+      <img src="https://static.wixstatic.com/media/8c7979_27e797317aa041d18f7ab261868a2471~mv2.jpg" alt="Diseño"/>
+      <div class="hg-tag"><span>Diseño</span><span class="hg-yr">2023</span></div>
+    </div>
+  </div>
+
+  <!-- Nombre fantasma al fondo -->
+  <div class="hero-ghost" aria-hidden="true">ALICIA BOZA</div>
+
+  <!-- Indicador de scroll -->
+  <div class="hero-scroll">
+    <div class="hs-wire"></div>
+    <span>Desplaza</span>
+  </div>
+
+</section>
+
+<!-- ══════════════════════════════════════════
+     TRABAJOS — Lista editorial
+══════════════════════════════════════════ -->
+<section id="trabajos" class="trabajos">
+
+  <div class="tr-header">
+    <div class="tr-header-left">
+      <span class="tr-count">(11)</span>
+      <h2 class="tr-titulo">Trabajos</h2>
+    </div>
+    <!-- FILTROS — *** AGREGA CATEGORÍAS SI NECESITAS *** -->
+    <div class="tr-filtros" id="filtros">
+      <button class="fb active" data-f="todo">Todo</button>
+      <button class="fb" data-f="fotografia">Fotografía</button>
+      <button class="fb" data-f="audiovisual">Audiovisual</button>
+      <button class="fb" data-f="diseno">Diseño</button>
+      <button class="fb" data-f="ilustracion">Ilustración</button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════
+       LISTA DE PROYECTOS
+       Cada .tr-fila es un proyecto.
+       Copia el bloque para agregar más.
+       data-cat = categoría del filtro
+       data-idx = número para el modal (empieza en 0)
+  ══════════════════════════════════ -->
+  <div class="tr-lista" id="tr-lista">
+
+    <!-- 01 Fotografía y postproducción -->
+    <div class="tr-fila" data-cat="fotografia" data-idx="0">
+      <div class="tr-fila-inner">
+        <span class="tr-num">01</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Fotografía y postproducción</h3>
+          <p class="tr-sub">Fotografía corporativa · Retratos · Social · Artística</p>
+        </div>
+        <span class="tr-cat-tag">Fotografía</span>
+        <span class="tr-yr">2024</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <!-- Preview flotante al hover -->
+      <div class="tr-preview">
+        <!-- *** REEMPLAZA: src="images/foto-postpro.jpg" *** -->
+        <img src="https://static.wixstatic.com/media/8c7979_ff5d9add470d4947adc118c1abc3a23d~mv2.jpg" alt="Fotografía"/>
+      </div>
+    </div>
+
+    <!-- 02 Fotografía de productos -->
+    <div class="tr-fila" data-cat="fotografia" data-idx="1">
+      <div class="tr-fila-inner">
+        <span class="tr-num">02</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Fotografía de productos</h3>
+          <p class="tr-sub">Still life · Composición · Dirección de arte</p>
+        </div>
+        <span class="tr-cat-tag">Fotografía</span>
+        <span class="tr-yr">2024</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://static.wixstatic.com/media/8c7979_506c67d57ffd43a0a60bb39e744b3fc1~mv2.jpg" alt="Productos"/>
+      </div>
+    </div>
+
+    <!-- 03 Retrato artístico -->
+    <div class="tr-fila" data-cat="fotografia" data-idx="2">
+      <div class="tr-fila-inner">
+        <span class="tr-num">03</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Retrato artístico</h3>
+          <p class="tr-sub">Retratos de estudio · Exteriores · Luz natural</p>
+        </div>
+        <span class="tr-cat-tag">Fotografía</span>
+        <span class="tr-yr">2024</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&q=80" alt="Retrato"/>
+      </div>
+    </div>
+
+    <!-- 04 Fotografía análoga -->
+    <div class="tr-fila" data-cat="fotografia" data-idx="3">
+      <div class="tr-fila-inner">
+        <span class="tr-num">04</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Fotografía análoga</h3>
+          <p class="tr-sub">35mm · Película · Grano analógico</p>
+        </div>
+        <span class="tr-cat-tag">Fotografía</span>
+        <span class="tr-yr">2023</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=500&q=80" alt="Análoga"/>
+      </div>
+    </div>
+
+    <!-- 05 Video y postproducción -->
+    <div class="tr-fila" data-cat="audiovisual" data-idx="4">
+      <div class="tr-fila-inner">
+        <span class="tr-num">05</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Video y postproducción</h3>
+          <p class="tr-sub">Dirección · Producción · Grabación · Montaje</p>
+        </div>
+        <span class="tr-cat-tag">Audiovisual</span>
+        <span class="tr-yr">2024</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1487887235947-a955ef187fea?w=500&q=80" alt="Video"/>
+      </div>
+    </div>
+
+    <!-- 06 Edición y color -->
+    <div class="tr-fila" data-cat="audiovisual" data-idx="5">
+      <div class="tr-fila-inner">
+        <span class="tr-num">06</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Edición y color</h3>
+          <p class="tr-sub">Post-producción · Color grading · Motion graphics</p>
+        </div>
+        <span class="tr-cat-tag">Audiovisual</span>
+        <span class="tr-yr">2023</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=500&q=80" alt="Edición"/>
+      </div>
+    </div>
+
+    <!-- 07 Ilustración -->
+    <div class="tr-fila" data-cat="ilustracion" data-idx="6">
+      <div class="tr-fila-inner">
+        <span class="tr-num">07</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Ilustración</h3>
+          <p class="tr-sub">Arte conceptual · Ilustración publicitaria · Dibujo técnico</p>
+        </div>
+        <span class="tr-cat-tag">Ilustración</span>
+        <span class="tr-yr">2023</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1588702547919-26089e690ecc?w=500&q=80" alt="Ilustración"/>
+      </div>
+    </div>
+
+    <!-- 08 Diseño editorial y digital -->
+    <div class="tr-fila" data-cat="diseno" data-idx="7">
+      <div class="tr-fila-inner">
+        <span class="tr-num">08</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Diseño editorial y digital</h3>
+          <p class="tr-sub">Revistas · Catálogos · Material promocional · Arte publicitario</p>
+        </div>
+        <span class="tr-cat-tag">Diseño</span>
+        <span class="tr-yr">2023</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Diseño Editorial"/>
+      </div>
+    </div>
+
+    <!-- 09 Packaging y tarjetas -->
+    <div class="tr-fila" data-cat="diseno" data-idx="8">
+      <div class="tr-fila-inner">
+        <span class="tr-num">09</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Packaging y tarjetas</h3>
+          <p class="tr-sub">Diseño de empaque · Identidad visual · Branding</p>
+        </div>
+        <span class="tr-cat-tag">Diseño</span>
+        <span class="tr-yr">2023</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=500&q=80" alt="Packaging"/>
+      </div>
+    </div>
+
+    <!-- 10 Diseño textil -->
+    <div class="tr-fila" data-cat="diseno" data-idx="9">
+      <div class="tr-fila-inner">
+        <span class="tr-num">10</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Diseño textil</h3>
+          <p class="tr-sub">Estampados · Patrones · Diseño de tela</p>
+        </div>
+        <span class="tr-cat-tag">Diseño</span>
+        <span class="tr-yr">2024</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=500&q=80" alt="Textil"/>
+      </div>
+    </div>
+
+    <!-- 11 Diseño gráfico publicitario -->
+    <div class="tr-fila" data-cat="diseno" data-idx="10">
+      <div class="tr-fila-inner">
+        <span class="tr-num">11</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">Diseño gráfico publicitario</h3>
+          <p class="tr-sub">Arte para comerciales · Piezas digitales · Campañas</p>
+        </div>
+        <span class="tr-cat-tag">Diseño</span>
+        <span class="tr-yr">2024</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&q=80" alt="Publicidad"/>
+      </div>
+    </div>
+
+    <!-- *** PARA AGREGAR UN PROYECTO NUEVO, COPIA ESTE BLOQUE:
+    <div class="tr-fila" data-cat="CATEGORIA" data-idx="11">
+      <div class="tr-fila-inner">
+        <span class="tr-num">12</span>
+        <div class="tr-info">
+          <h3 class="tr-nombre">NOMBRE DEL PROYECTO</h3>
+          <p class="tr-sub">SUBTÍTULO DESCRIPTIVO</p>
+        </div>
+        <span class="tr-cat-tag">CATEGORÍA</span>
+        <span class="tr-yr">2024</span>
+        <span class="tr-flecha">→</span>
+      </div>
+      <div class="tr-preview">
+        <img src="images/MI-IMAGEN.jpg" alt="Descripción"/>
+      </div>
+    </div>
+    *** -->
+
+  </div><!-- fin tr-lista -->
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div id="modal-bg" class="modal-bg"></div>
+  <div class="modal-caja">
+    <button id="modal-cerrar" class="modal-cerrar">✕ Cerrar</button>
+    <div id="modal-cuerpo" class="modal-cuerpo"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SOBRE MÍ
+══════════════════════════════════════════ -->
+<section id="sobre" class="sobre">
+  <div class="sobre-inner">
+
+    <!-- Columna izquierda: foto + datos -->
+    <div class="sobre-izq">
+      <div class="sobre-foto-wrap" data-reveal>
+        <!-- *** REEMPLAZA: src="images/retrato.jpg" *** -->
+        <img src="https://static.wixstatic.com/media/8c7979_ff5d9add470d4947adc118c1abc3a23d~mv2.jpg" alt="Alicia Boza"/>
+        <div class="sobre-foto-marco"></div>
+      </div>
+
+      <div class="sobre-datos" data-reveal>
+        <div class="sd-fila">
+          <span class="sd-etiq">Ubicación</span>
+          <span class="sd-val">Lima, Perú</span>
+        </div>
+        <div class="sd-fila">
+          <span class="sd-etiq">Email</span>
+          <!-- *** CAMBIA EL EMAIL *** -->
+          <a href="mailto:aliciasofiaboza@gmail.com" class="sd-val sd-link">aliciasofiaboza@gmail.com</a>
+        </div>
+        <div class="sd-fila">
+          <span class="sd-etiq">Teléfono</span>
+          <!-- *** CAMBIA EL TELÉFONO *** -->
+          <a href="tel:+51983922099" class="sd-val sd-link">(+51) 983 922 099</a>
+        </div>
+        <div class="sd-fila">
+          <span class="sd-etiq">Idiomas</span>
+          <span class="sd-val">Español · Inglés básico</span>
+        </div>
+        <!-- Redes sociales -->
+        <div class="sd-redes">
+          <!-- *** CAMBIA LOS LINKS DE REDES *** -->
+          <a href="https://www.instagram.com/alicia_boza_" target="_blank" class="sd-red">Instagram ↗</a>
+          <a href="https://www.linkedin.com/in/alicia-boza-ontaneda-443bb6154/" target="_blank" class="sd-red">LinkedIn ↗</a>
+          <a href="https://aliciasofiaboza.wixsite.com/my-site" target="_blank" class="sd-red">Portafolio Wix ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Columna derecha: texto -->
+    <div class="sobre-der">
+      <div class="sobre-etiq" data-reveal>— Sobre mí</div>
+
+      <h2 class="sobre-titulo" data-reveal>
+        Realizadora<br/><em>Multidisciplinaria</em>
+      </h2>
+
+      <!-- *** TEXTO REAL DEL WIX *** -->
+      <p class="sobre-bio" data-reveal>
+        Soy realizadora audiovisual y diseñadora multidisciplinaria, apasionada por contar historias a través de imágenes. Mi formación en Dirección de Cine y Televisión, junto con mi experiencia en diseño publicitario e ilustración, me ha permitido explorar distintas formas de narrar.
+      </p>
+      <p class="sobre-bio" data-reveal>
+        Este espacio es una ventana a mi trabajo, donde comparto proyectos que combinan creatividad, técnica y arte. Creo en el poder de las imágenes para transmitir ideas, conectar con las personas y generar impacto.
+      </p>
+
+      <!-- Formación — SIN nombres de institutos, solo logros -->
+      <div class="sobre-form" data-reveal>
+        <div class="sf-etiq">Formación</div>
+        <div class="sf-item">
+          <span class="sf-yr">2022 – 2024</span>
+          <div class="sf-detalle">
+            <strong>Dirección de Cine y Televisión</strong>
+            <span>Bachiller técnico · Lima, Perú</span>
+          </div>
+        </div>
+        <div class="sf-item">
+          <span class="sf-yr">2022 – 2024</span>
+          <div class="sf-detalle">
+            <strong>Dirección de Arte para Cine</strong>
+            <span>Taller especializado · Lima, Perú</span>
+          </div>
+        </div>
+        <div class="sf-item">
+          <span class="sf-yr">2012 – 2014</span>
+          <div class="sf-detalle">
+            <strong>Diseño Gráfico</strong>
+            <span>Especialización en ilustración · Lima, Perú</span>
+          </div>
+        </div>
+        <div class="sf-item">
+          <span class="sf-yr">2014 – 2015</span>
+          <div class="sf-detalle">
+            <strong>Talleres de Fotografía</strong>
+            <span>Lima, Perú</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- fin sobre-der -->
+  </div><!-- fin sobre-inner -->
+</section>
+
+<!-- ══════════════════════════════════════════
+     SKILLS — SOFTWARE Y HABILIDADES
+══════════════════════════════════════════ -->
+<section id="skills" class="skills">
+  <div class="skills-inner">
+
+    <div class="skills-head" data-reveal>
+      <span class="skills-etiq">— Skills</span>
+      <h2 class="skills-titulo">Herramientas<br/><em>&amp; Habilidades</em></h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- Columna 1: Imagen y fotografía -->
+      <div class="sk-col" data-reveal>
+        <div class="sk-col-label">Imagen y fotografía</div>
+        <!-- *** CAMBIA NOMBRE Y PORCENTAJE (data-lvl) *** -->
+        <div class="sk-row"><span class="sk-nom">Photoshop</span><div class="sk-barra"><div class="sk-relleno" data-lvl="95" style="--c:#31A8FF"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">Lightroom</span><div class="sk-barra"><div class="sk-relleno" data-lvl="95" style="--c:#5AB0FF"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">Capture One</span><div class="sk-barra"><div class="sk-relleno" data-lvl="80" style="--c:#E8C48E"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">Illustrator</span><div class="sk-barra"><div class="sk-relleno" data-lvl="88" style="--c:#FF9A00"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">InDesign</span><div class="sk-barra"><div class="sk-relleno" data-lvl="82" style="--c:#FF3366"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">Corel Draw</span><div class="sk-barra"><div class="sk-relleno" data-lvl="72" style="--c:#00B050"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">Affinity Designer</span><div class="sk-barra"><div class="sk-relleno" data-lvl="75" style="--c:#7B61FF"></div></div></div>
+      </div>
+
+      <!-- Columna 2: Audiovisual y motion -->
+      <div class="sk-col" data-reveal>
+        <div class="sk-col-label">Audiovisual y motion</div>
+        <div class="sk-row"><span class="sk-nom">Premiere Pro</span><div class="sk-barra"><div class="sk-relleno" data-lvl="90" style="--c:#9999FF"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">DaVinci Resolve</span><div class="sk-barra"><div class="sk-relleno" data-lvl="85" style="--c:#E8C48E"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">After Effects</span><div class="sk-barra"><div class="sk-relleno" data-lvl="78" style="--c:#9999FF"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">Final Cut</span><div class="sk-barra"><div class="sk-relleno" data-lvl="75" style="--c:#E34D4D"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">Audition</span><div class="sk-barra"><div class="sk-relleno" data-lvl="68" style="--c:#9999FF"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">ArtRage / SketchBook</span><div class="sk-barra"><div class="sk-relleno" data-lvl="82" style="--c:#FF6B35"></div></div></div>
+        <div class="sk-row"><span class="sk-nom">Office</span><div class="sk-barra"><div class="sk-relleno" data-lvl="90" style="--c:#D83B01"></div></div></div>
+      </div>
+
+      <!-- Columna 3: Habilidades blandas -->
+      <div class="sk-col" data-reveal>
+        <div class="sk-col-label">Habilidades blandas</div>
+        <div class="soft-tags">
+          <span>Trabajo en equipo</span>
+          <span>Creatividad</span>
+          <span>Manejo de crisis</span>
+          <span>Puntualidad</span>
+          <span>Empatía</span>
+          <span>Gestión de negocios</span>
+          <span>Narrativa visual</span>
+          <span>Dirección de arte</span>
+        </div>
+      </div>
+
+    </div><!-- fin skills-grid -->
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CONTACTO
+══════════════════════════════════════════ -->
+<section id="contacto" class="contacto">
+
+  <!-- Título gigante -->
+  <div class="ct-titulo-wrap">
+    <h2 class="ct-titulo">
+      <span class="ct-linea">Trabajemos</span>
+      <span class="ct-linea ct-outline"><em>juntos.</em></span>
+    </h2>
+  </div>
+
+  <div class="ct-cuerpo">
+
+    <!-- Columna izquierda: datos y redes -->
+    <div class="ct-izq" data-reveal>
+      <!-- *** TEXTO DEL WIX *** -->
+      <p class="ct-desc">Siempre estoy en búsqueda de nuevas oportunidades.<br/>Vamos a conectarnos.</p>
+
+      <div class="ct-links">
+        <!-- *** CAMBIA TUS DATOS *** -->
+        <a href="mailto:aliciasofiaboza@gmail.com" class="ct-link">
+          <span class="ctl-etiq">Email</span>
+          <span class="ctl-val">aliciasofiaboza@gmail.com</span>
+          <span class="ctl-arr">↗</span>
+        </a>
+        <a href="tel:+51983922099" class="ct-link">
+          <span class="ctl-etiq">Teléfono</span>
+          <span class="ctl-val">(+51) 983 922 099</span>
+          <span class="ctl-arr">↗</span>
+        </a>
+        <!-- *** CAMBIA TUS REDES *** -->
+        <a href="https://www.instagram.com/alicia_boza_" target="_blank" class="ct-link">
+          <span class="ctl-etiq">Instagram</span>
+          <span class="ctl-val">@alicia_boza_</span>
+          <span class="ctl-arr">↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/alicia-boza-ontaneda-443bb6154/" target="_blank" class="ct-link">
+          <span class="ctl-etiq">LinkedIn</span>
+          <span class="ctl-val">Alicia Boza Ontaneda</span>
+          <span class="ctl-arr">↗</span>
+        </a>
+        <a href="https://aliciasofiaboza.wixsite.com/my-site" target="_blank" class="ct-link">
+          <span class="ctl-etiq">Portafolio</span>
+          <span class="ctl-val">aliciasofiaboza.wixsite.com</span>
+          <span class="ctl-arr">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Columna derecha: formulario -->
+    <!-- *** PARA RECIBIR EMAILS: agrega action="https://formspree.io/f/TUCODIGO" method="POST" *** -->
+    <form id="formulario" class="ct-form" data-reveal novalidate>
+      <div class="fg">
+        <label for="f-nombre">Nombre</label>
+        <input id="f-nombre" name="nombre" type="text" placeholder="Tu nombre completo" required/>
+      </div>
+      <div class="fg">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" placeholder="tu@email.com" required/>
+      </div>
+      <div class="fg">
+        <label for="f-tipo">Tipo de proyecto</label>
+        <select id="f-tipo" name="tipo">
+          <option value="">Selecciona una categoría</option>
+          <option>Fotografía</option>
+          <option>Video y audiovisual</option>
+          <option>Diseño gráfico</option>
+          <option>Ilustración</option>
+          <option>Packaging y branding</option>
+          <option>Diseño textil</option>
+          <option>Otro</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label for="f-msg">Mensaje</label>
+        <textarea id="f-msg" name="mensaje" rows="5" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+      </div>
+      <button type="submit" class="f-enviar">
+        <span>Enviar mensaje</span><span class="f-arr">→</span>
+      </button>
+      <p id="f-ok" class="f-ok">¡Mensaje enviado! Pronto estaré en contacto.</p>
+    </form>
+
+  </div><!-- fin ct-cuerpo -->
+
+  <!-- FOOTER STRIP -->
+  <div class="footer">
+    <div class="footer-redes">
+      <!-- *** CAMBIA LOS LINKS *** -->
+      <a href="https://www.instagram.com/alicia_boza_" target="_blank">Instagram</a>
+      <a href="https://www.linkedin.com/in/alicia-boza-ontaneda-443bb6154/" target="_blank">LinkedIn</a>
+      <a href="https://aliciasofiaboza.wixsite.com/my-site" target="_blank">Wix</a>
+    </div>
+    <!-- *** CAMBIA EL COPYRIGHT *** -->
+    <p class="footer-copy">© 2024 Alicia Boza · Lima, Perú</p>
+    <!-- Nombre enorme al fondo estilo Derek Cole -->
+    <a href="#inicio" class="footer-nombre">ALICIA BOZA</a>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
